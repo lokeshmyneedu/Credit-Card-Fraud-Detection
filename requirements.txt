@@ -1,0 +1,36 @@
+# Credit Card Fraud Detection Project
+# Requirements for ML Pipeline
+
+# Core Data Science
+numpy>=1.21.0
+pandas>=1.3.0
+scipy>=1.7.0
+
+# Machine Learning
+scikit-learn>=1.5.0,<1.6.0
+imbalanced-learn>=0.12.0
+
+# Visualization
+matplotlib>=3.4.0
+seaborn>=0.11.0
+
+# Model Persistence
+joblib>=1.1.0
+
+# Jupyter Notebooks
+jupyter>=1.0.0
+notebook>=6.4.0
+ipykernel>=6.0.0
+
+# Code Quality
+black>=22.0.0
+flake8>=4.0.0
+isort>=5.10.0
+
+# Testing
+pytest>=7.0.0
+pytest-cov>=3.0.0
+
+
+fastapi==0.103.0
+uvicorn==0.23.0
